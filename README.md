@@ -11,7 +11,8 @@ A lightweight, **no-root** custom Notification Panel & Control Center APK built 
 
 ## Download APK
 
-Grab the signed release APK directly from **[Releases → v1.0.0](https://github.com/nischaymagre28-commits/pixel10a-liquid-glass-shade/releases/latest)** (`Pixel10a-LiquidGlass-Shade-v1.0.apk`, ~1.7 MB).
+Download the signed APK directly on your Google Pixel 10a:  
+**[⬇️ Pixel10a-LiquidGlass-Shade-v1.0.apk (`1.7 MB`)](https://github.com/nischaymagre28-commits/pixel10a-liquid-glass-shade/raw/main/releases/Pixel10a-LiquidGlass-Shade-v1.0.apk)** *(also linked from [Releases → v1.0.0](https://github.com/nischaymagre28-commits/pixel10a-liquid-glass-shade/releases/tag/v1.0.0))*
 
 - **Package:** `com.pixel10a.glassshade`
 - **Target / Compile SDK:** Android 16 (`API 36`)
