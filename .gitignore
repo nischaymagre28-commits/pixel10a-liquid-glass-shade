@@ -1,0 +1,8 @@
+# Build artifacts & signing keys (never commit private keystores!)
+build/
+*.jks
+*.keystore
+*.idsig
+*.apk
+.DS_Store
+assets_preview/
